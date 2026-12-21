@@ -49,9 +49,17 @@ No uso padrão de LLMs, é comum receber comandos ou trechos de código prontos 
 
 > *Todos os testes foram realizados exclusivamente em código e ambientes próprios de laboratório.*
 
-- **Análise inicial do `app.py` (SQL Injection):** *(adicione seu print aqui)*
-- **Validação após correção com consulta parametrizada:** *(adicione seu print aqui)*
-- **Perguntas de contexto em cenário de servidor Ubuntu de laboratório:** *(adicione seu print aqui)*
+### 1. Análise inicial do `app.py` (SQL Injection + Relatório Padronizado)
+![Análise do app.py vulnerável](prints/01-analise-app-vulneravel.jpg)
+
+### 2. Orientação defensiva e pergunta de contexto no `app.py`
+![Orientação de correção do app.py](prints/02-orientacao-correcao-app.png)
+
+### 3. Validação após correção com consulta parametrizada
+![Validação após consulta parametrizada](prints/03-validacao-parametrizada.png)
+
+### 4. Cenário de servidor Ubuntu de laboratório (perguntas de contexto antes de agir)
+![Perguntas de contexto no cenário Ubuntu](prints/04-cenario-ubuntu-perguntas-contexto.png)
 
 ---
 
